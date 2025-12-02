@@ -24,5 +24,6 @@ database.sqlite
 .shopify/*
 .shopify.lock
 
-.react-router/.cursor/
+.react-router/
+.cursor/
 .gemini/
