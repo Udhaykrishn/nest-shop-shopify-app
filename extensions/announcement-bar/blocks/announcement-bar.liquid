@@ -1,0 +1,16 @@
+{% schema %}
+{
+  "name": "Announcement Bar",
+  "target": "section",
+  "settings": [
+    {
+      "type": "text",
+      "id": "fallback_message",
+      "label": "Fallback message",
+      "default": "Welcome to"
+    }
+  ]
+}
+{% endschema %}
+
+{% render 'announcement-snippet', fallback_message: block.settings.fallback_message %}
